@@ -1,7 +1,7 @@
 FROM postgres:18.6-trixie AS builder
 
-ENV PGMQ_VERSION=1.13.1
-ENV PGMQ_TAG='v1.13.1'
+ENV PGMQ_VERSION=1.13.2
+ENV PGMQ_TAG='v1.13.2'
 ENV PG_MAJOR=18
 
 RUN buildDependencies="build-essential \

@@ -7,7 +7,7 @@ variable "PG_VERSION" {
 }
 
 variable "PGMQ_VERSION" {
-  default = "1.13.1"
+  default = "1.13.2"
 }
 
 variable "DISTRO" {
